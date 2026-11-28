@@ -37,6 +37,8 @@ FL2VA_TURBO_PREVIEW_REVISION = "587e806edadec7b92393556b3ac3115cadfb32be"
 FL2VA_TURBO8_PRUNED_REVISION = "c64ac4de8c5101af8a1b2057038d13fc1e72f950"
 FL2VA_TURBO_OCTOBER_REVISION = "30f485ed874aa44c8183348ad361c5eabad318da"
 PIKA_FLEX_REVISION = "3ff166447d5edb1406107ab8370c42000ce173e4"
+HYPERFLOW_PRUNED_REVISION = "f74b87f48a25ce2ea9f67ec1250f0afe7634f9e1"
+OPEN_REGENERATE_IC_REVISION = "7d6e5e288e9ff9d6f6812abb6540e84327fa74bf"
 
 
 def _hf(repo: str, revision: str, path: str) -> str:
@@ -460,6 +462,36 @@ CATALOG = {
             1_956_172_304,
             "de3745ceb7d8d5c20898dd8fa3a05f1c0b00089ccd55297b2a8bab95c766b0e0",
             "54472221d27c695fca9621b0c3ed52f06c4af707",
+        ),
+        ModelArtifact(
+            "h3.community.hyperflow-8step-v1-pruned",
+            "h3-open-community",
+            "accelerator-lora",
+            "loras",
+            "minimax_h3_hyperflow_8step_v1.0_comfyui_pruned_bf16.safetensors",
+            _hf(
+                "robertbschuette/MiniMax-H3-Turbo-Lora-ComfyUI",
+                HYPERFLOW_PRUNED_REVISION,
+                "minimax_h3_hyperflow_8step_v1.0_comfyui_pruned_bf16.safetensors",
+            ),
+            3_912_313_312,
+            "d8e9c618c12614aeae605a1fb7da42ae626ba79b8d53f534dfbfb119de28f06f",
+            HYPERFLOW_PRUNED_REVISION,
+        ),
+        ModelArtifact(
+            "h3.community.open-regenerate-2k-ic",
+            "h3-open-community",
+            "refiner-lora",
+            "loras",
+            "minimax_h3_open_regenerate_2k_ic_comfy_bf16.safetensors",
+            _hf(
+                "slmonker/Open-H3-Regenerate-2K-IC-ComfyUI",
+                OPEN_REGENERATE_IC_REVISION,
+                "minimax_h3_open_regenerate_2k_ic_comfy_bf16.safetensors",
+            ),
+            5_868_430_560,
+            "a0c93dce50d9034cc084073b6c095d09ff25ad02351ac4d4f10113d67ae64ab3",
+            OPEN_REGENERATE_IC_REVISION,
         ),
         ModelArtifact(
             "h3.community.open-rank16",
