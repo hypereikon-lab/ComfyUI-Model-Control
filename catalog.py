@@ -31,6 +31,7 @@ REF_TURBO8_REVISION = "0eebcc7e79f9cb200927c80b8e7595265b770e34"
 REF_TURBO8_V11_REVISION = "30f485ed874aa44c8183348ad361c5eabad318da"
 PDMD_REVISION = "c41575a27fe1e7d7dcc4630e6cc410130dcbba53"
 DMAD_REVISION = "1db9d50082f491fb5b2fbbee7499fb93e9190c51"
+DMAD_8_REVISION = "4e6da46acdd9e8cab79b061a0e76663c50f70ddc"
 H3_VAE_INT8_REVISION = "d8023be02fefbb3633b0cd335c3879f91177299d"
 FASTH3_TRIM_REVISION = "f66c13dc17391dd4da99242a407918b92bf7d5fc"
 FL2VA_TURBO_PREVIEW_REVISION = "587e806edadec7b92393556b3ac3115cadfb32be"
@@ -218,6 +219,15 @@ CATALOG = {
             366_647_000,
             "ddfdd94f4c9a0f32bf3649bb8e98ca20db572e4db6bcd9cca546a5b33ea32d11",
             DMAD_REVISION,
+        ),
+        ModelArtifact(
+            "h3.dmad-8-rank58", "h3-experimental", "accelerator-lora", "loras",
+            "minimax_h3_DMAD_8step_full_lora_avg_rank_58_bf16.safetensors",
+            _hf("Kijai/MiniMax-H3-experimental", DMAD_8_REVISION,
+                "loras/minimax_h3_DMAD_8step_full_lora_avg_rank_58_bf16.safetensors"),
+            561_975_920,
+            "23bd8286abaf733475fa0eedb9ce05e6d8220350ad35ca725126175095930425",
+            DMAD_8_REVISION,
         ),
         ModelArtifact(
             "h3.fl2va.trunk.int8-convrot",
